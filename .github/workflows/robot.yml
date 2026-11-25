@@ -1,0 +1,42 @@
+name: Robot trading demo
+
+on:
+  schedule:
+    # ogni 10 minuti, 13:00-21:50 UTC, lun-ven: copre la borsa USA con ora solare e legale
+    - cron: "*/10 13-21 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: "Prova senza ordini"
+        type: boolean
+        default: true
+
+concurrency:
+  group: robot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  giro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Giro del robot
+        env:
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.prova) && '1' || '0' }}
+        run: python3 -m bot.main
+      - name: Salva diario e report
+        if: always()
+        run: |
+          git config user.name "robot-trading-demo"
+          git config user.email "robot-trading-demo@users.noreply.github.com"
+          git add state reports
+          if ! git diff --cached --quiet; then
+            git commit -q -m "giro $(TZ=America/New_York date +'%Y-%m-%d %H:%M') ET"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
