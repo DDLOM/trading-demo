@@ -1,13 +1,27 @@
 name: Robot trading demo
 
+# Una sessione per giorno di borsa: parte prima dell'apertura, fa un giro ogni
+# 5 minuti, chiude tutto prima della chiusura, scrive il report e si spegne.
+# Più orari di partenza per sicurezza: se una sessione è già attiva, le altre
+# aspettano in coda e poi si spengono subito.
 on:
   schedule:
-    # ogni 10 minuti, 13:00-21:50 UTC, lun-ven: copre la borsa USA con ora solare e legale
-    - cron: "*/10 13-21 * * 1-5"
+    - cron: "7 13 * * 1-5"
+    - cron: "37 13 * * 1-5"
+    - cron: "7 14 * * 1-5"
+    - cron: "37 14 * * 1-5"
+    - cron: "7 16 * * 1-5"
+    - cron: "7 18 * * 1-5"
+    - cron: "7 20 * * 1-5"
+    - cron: "40 21 * * 1-5"
   workflow_dispatch:
     inputs:
       prova:
         description: "Prova senza ordini"
+        type: boolean
+        default: true
+      singolo:
+        description: "Un solo giro (invece della sessione intera)"
         type: boolean
         default: true
 
@@ -17,26 +31,59 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
-  giro:
+  sessione:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
+    env:
+      ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+      ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.prova) && '1' || '0' }}
+      SINGOLO: ${{ (github.event_name == 'workflow_dispatch' && inputs.singolo) && '1' || '0' }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - name: Giro del robot
-        env:
-          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
-          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
-          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.prova) && '1' || '0' }}
-        run: python3 -m bot.main
-      - name: Salva diario e report
-        if: always()
+      - name: Sessione del robot
         run: |
+          set +e
           git config user.name "robot-trading-demo"
           git config user.email "robot-trading-demo@users.noreply.github.com"
-          git add state reports
-          if ! git diff --cached --quiet; then
-            git commit -q -m "giro $(TZ=America/New_York date +'%Y-%m-%d %H:%M') ET"
-            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          salva() {
+            git add state reports
+            if ! git diff --cached --quiet; then
+              git commit -q -m "giro $(TZ=America/New_York date +'%Y-%m-%d %H:%M') ET"
+              for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
+            fi
+          }
+          campo() { python3 -c "import json,sys; print(json.loads(sys.argv[1]).get(sys.argv[2], ''))" "$1" "$2"; }
+
+          if [ "$SINGOLO" = "1" ]; then
+            python3 -m bot.main --stato || true
+            python3 -m bot.main; esito=$?
+            salva; exit $esito
           fi
+
+          INIZIO=$(date +%s); ERRORI=0
+          while true; do
+            S=$(python3 -m bot.main --stato) && ERRORI=0 || ERRORI=$((ERRORI+1))
+            echo "$(date -u +%H:%M) $S"
+            if [ "$(campo "$S" azione)" = "errore" ] || [ $ERRORI -ge 5 ]; then
+              echo "Errore ripetuto: mi fermo"; salva; exit 1
+            fi
+            case "$(campo "$S" azione)" in
+              fine) salva; exit 0 ;;
+              attendi) A=$(campo "$S" attesa_s); sleep "${A:-60}" ;;
+              giro)
+                python3 -m bot.main || true
+                salva
+                sleep $(( 300 - $(date +%s) % 300 + 20 )) ;;
+              *) sleep 60 ;;
+            esac
+            if [ $(( $(date +%s) - INIZIO )) -gt 20400 ]; then
+              echo "Quasi 6 ore: passo il testimone a una nuova sessione"
+              gh workflow run robot.yml -f prova=false -f singolo=false
+              exit 0
+            fi
+          done

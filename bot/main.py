@@ -184,6 +184,29 @@ class Giro:
         return 0
 
 
+def stato(api, cfg, adesso_utc):
+    """Cosa deve fare la sessione adesso: 'giro', 'attendi' (con secondi) o 'fine'."""
+    adesso = adesso_utc.astimezone(ET)
+    oggi = adesso.date().isoformat()
+    acc = api.account()
+    if acc.get("account_number") != cfg["conto_atteso"]:
+        return {"azione": "errore", "motivo": "conto diverso da quello atteso"}
+    cal = api.calendar(oggi, oggi) or []
+    giorno = next((c for c in cal if c.get("date") == oggi), None)
+    if not giorno:
+        return {"azione": "fine", "motivo": "borsa chiusa oggi"}
+    apertura = dt.datetime.combine(adesso.date(), dt.time.fromisoformat(giorno["open"]), ET)
+    chiusura = dt.datetime.combine(adesso.date(), dt.time.fromisoformat(giorno["close"]), ET)
+    if adesso < apertura - dt.timedelta(minutes=10):
+        attesa = (apertura - dt.timedelta(minutes=10) - adesso).total_seconds()
+        return {"azione": "attendi", "attesa_s": int(min(max(attesa, 30), 1800)), "motivo": "prima dell'apertura"}
+    if adesso <= chiusura + dt.timedelta(minutes=10):
+        return {"azione": "giro", "motivo": "seduta in corso"}
+    if os.path.exists(percorso("reports", oggi + ".md")):
+        return {"azione": "fine", "motivo": "giornata chiusa e report scritto"}
+    return {"azione": "giro", "motivo": "manca il report del giorno"}
+
+
 def main(argv=None):
     argv = argv if argv is not None else sys.argv[1:]
     cfg = carica_json(percorso("config.json"), None)
@@ -195,9 +218,13 @@ def main(argv=None):
     try:
         api = Alpaca()
     except AlpacaError as e:
-        print("ERRORE:", e)
+        print(json.dumps({"azione": "errore", "motivo": str(e)}) if "--stato" in argv else "ERRORE: %s" % e)
         return 2
     try:
+        if "--stato" in argv:
+            s = stato(api, cfg, adesso)
+            print(json.dumps(s, ensure_ascii=False))
+            return 2 if s["azione"] == "errore" else 0
         return Giro(api, cfg, adesso, prova).esegui()
     except AlpacaError as e:
         print("ERRORE Alpaca:", e)

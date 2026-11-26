@@ -168,6 +168,21 @@ class TestGiro(unittest.TestCase):
         M.Giro(api, CFG, self.ora(10, 30)).esegui()
         self.assertEqual(api.chiusure, 2)
 
+    def test_stato(self):
+        api = ApiFinta()
+        self.assertEqual(M.stato(api, CFG, self.ora(8, 0))["azione"], "attendi")
+        self.assertEqual(M.stato(api, CFG, self.ora(9, 25))["azione"], "giro")
+        self.assertEqual(M.stato(api, CFG, self.ora(15, 55))["azione"], "giro")
+        self.assertEqual(M.stato(api, CFG, self.ora(16, 30))["azione"], "giro")  # manca il report
+        open(os.path.join(self.tmp, "reports", "2026-11-24.md"), "w").close()
+        self.assertEqual(M.stato(api, CFG, self.ora(16, 30))["azione"], "fine")
+        self.assertEqual(M.stato(ApiFinta(conto="X"), CFG, self.ora(10, 0))["azione"], "errore")
+
+    def test_stato_festivo(self):
+        api = ApiFinta()
+        api.calendar = lambda a, b: [{"date": "2026-11-27", "open": "09:30", "close": "13:00"}]
+        self.assertEqual(M.stato(api, CFG, self.ora(10, 0, "2026-11-26"))["azione"], "fine")
+
     def test_report(self):
         fills = [{"id": "a", "symbol": "SMCI", "side": "buy", "qty": "93", "price": "25.80",
                   "transaction_time": "2026-11-24T14:51:00Z", "order_id": "o1"},
