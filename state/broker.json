@@ -1,3 +1,67 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "buy",
+      "qty": "38",
+      "price": 15.41,
+      "at": "2026-11-30T14:55:22.73115Z",
+      "date": "2026-11-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "buy",
+      "qty": "45",
+      "price": 15.41,
+      "at": "2026-11-30T14:55:23.69321Z",
+      "date": "2026-11-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "52",
+      "price": 14.46,
+      "at": "2026-11-30T15:32:56.952028Z",
+      "date": "2026-11-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "31",
+      "price": 14.46,
+      "at": "2026-11-30T15:32:57.958642Z",
+      "date": "2026-11-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "AVGO",
+      "side": "buy",
+      "qty": "7",
+      "price": 329.45,
+      "at": "2026-11-30T18:20:22.238038Z",
+      "date": "2026-11-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": "6",
+      "price": 327.07,
+      "at": "2026-11-30T19:45:17.771023Z",
+      "date": "2026-11-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "AVGO",
+      "side": "sell",
+      "qty": "1",
+      "price": 327.07,
+      "at": "2026-11-30T19:45:18.168941Z",
+      "date": "2026-11-30"
+    }
+  ]
 }

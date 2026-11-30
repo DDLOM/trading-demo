@@ -1,26 +1,55 @@
 {
-  "data": "2026-11-27",
-  "equity_usd": 2728.0,
-  "pnl_giorno_usd": 0.0,
-  "rendimento_totale_pct": 0.0,
-  "spy_dal_inizio_pct": -0.2,
-  "n_operazioni": 0,
-  "operazioni": [],
-  "in_tasca_eur": 2437.56,
-  "guadagno_netto_eur": -62.44,
-  "rendimento_netto_pct": -2.5,
+  "data": "2026-11-30",
+  "equity_usd": 2632.49,
+  "pnl_giorno_usd": -95.51,
+  "rendimento_totale_pct": -3.5,
+  "spy_dal_inizio_pct": 0.25,
+  "n_operazioni": 4,
+  "operazioni": [
+    {
+      "simbolo": "IREN",
+      "qty": 52.0,
+      "acquisto": 15.41,
+      "vendita": 14.46,
+      "lordo_usd": -49.4
+    },
+    {
+      "simbolo": "IREN",
+      "qty": 31.0,
+      "acquisto": 15.41,
+      "vendita": 14.46,
+      "lordo_usd": -29.45
+    },
+    {
+      "simbolo": "AVGO",
+      "qty": 6.0,
+      "acquisto": 329.45,
+      "vendita": 327.07,
+      "lordo_usd": -14.28
+    },
+    {
+      "simbolo": "AVGO",
+      "qty": 1.0,
+      "acquisto": 329.45,
+      "vendita": 327.07,
+      "lordo_usd": -2.38
+    }
+  ],
+  "in_tasca_eur": 2364.3,
+  "guadagno_netto_eur": -135.7,
+  "rendimento_netto_pct": -5.43,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": 0.0
+      "eur": -87.67
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
-      "eur": 0.0
+      "eur": -0.13
     },
     {
       "voce": "Commissioni broker",
-      "eur": 0.0
+      "eur": -0.0
     },
     {
       "voce": "Cambio in entrata (EUR -> USD)",
@@ -28,24 +57,24 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 7.95
+      "eur": 22.38
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -45.63
+      "eur": -45.9
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -12.25
+      "eur": -11.88
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
-      "eur": 0
+      "eur": -0.0
     },
     {
       "voce": "IVAFE (stima, pro rata)",
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": null
+  "ultimo_motivo_senza_ingresso": "troppo vicino alla chiusura"
 }
