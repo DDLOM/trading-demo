@@ -40,3 +40,4 @@
 {"ora_et": "2026-11-30 13:05", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 660.12 (apertura 655.76, metà range 656.25)"}
 {"ora_et": "2026-11-30 13:10", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 660.73 (apertura 655.76, metà range 656.25)"}
 {"ora_et": "2026-11-30 13:15", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 659.81 (apertura 655.76, metà range 656.25)"}
+{"ora_et": "2026-11-30 13:20", "evento": "ingresso", "ordine_id": "9f78168d-f3ba-478d-adbc-7b4280e027a0", "stato": "pending_new", "simbolo": "AVGO", "setup": "BREAKOUT", "motivo": "chiusura 329.62 sopra il massimo di giornata 328.93 dopo consolidamento", "qty": 7, "ingresso_circa": 329.62, "stop": 327.11, "target": 334.64, "perdita_max_usd": 17.57, "controvalore_usd": 2307.34, "vol_rel": 1.6, "candidati": 1}
