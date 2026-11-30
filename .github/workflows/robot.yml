@@ -2,17 +2,14 @@ name: Robot trading demo
 
 # Una sessione per giorno di borsa: parte prima dell'apertura, fa un giro ogni
 # 5 minuti, chiude tutto prima della chiusura, scrive il report e si spegne.
-# Più orari di partenza per sicurezza: se una sessione è già attiva, le altre
-# aspettano in coda e poi si spengono subito.
 on:
+  # Avvio principale: Claude scrive avvio/ogni giorno prima dell'apertura e il push fa partire subito la sessione.
+  push:
+    branches: [main]
+    paths: ["avvio/**"]
+  # Riserva: GitHub può ritardare questi orari anche di ore; se la sessione è già attiva, aspettano e poi si spengono.
   schedule:
-    - cron: "7 13 * * 1-5"
-    - cron: "37 13 * * 1-5"
     - cron: "7 14 * * 1-5"
-    - cron: "37 14 * * 1-5"
-    - cron: "7 16 * * 1-5"
-    - cron: "7 18 * * 1-5"
-    - cron: "7 20 * * 1-5"
     - cron: "40 21 * * 1-5"
   workflow_dispatch:
     inputs:
