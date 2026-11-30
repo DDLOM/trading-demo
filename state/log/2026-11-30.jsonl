@@ -1,1 +1,2 @@
 {"ora_et": "2026-11-30 09:50", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 656.98 (apertura 655.76, metà range 656.25)"}
+{"ora_et": "2026-11-30 09:55", "evento": "ingresso", "ordine_id": "f71d502d-d2cc-4f25-92fe-a4ce9bf95a25", "stato": "pending_new", "simbolo": "IREN", "setup": "ORB", "motivo": "chiusura 15.45 sopra il massimo dei primi 15' 15.39", "qty": 83, "ingresso_circa": 15.45, "stop": 14.46, "target": 17.42, "perdita_max_usd": 82.17, "controvalore_usd": 1282.35, "vol_rel": 1.7, "candidati": 1}
