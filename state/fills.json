@@ -61,5 +61,41 @@
     "price": "327.07",
     "transaction_time": "2026-11-30T19:45:18.168941Z",
     "order_id": "9e3fc667-64af-45fb-a872-ceeddd2045c7"
+  },
+  {
+    "id": "20261201095027838::26023a78-fa78-4a95-8cfb-20d1f978c627",
+    "symbol": "IREN",
+    "side": "buy",
+    "qty": "100",
+    "price": "16.21",
+    "transaction_time": "2026-12-01T14:50:27.838485Z",
+    "order_id": "af66109f-7198-48fc-950d-1113b8841eae"
+  },
+  {
+    "id": "20261201095030721::ffc5f46f-d911-4d45-bfe8-dc11033c448e",
+    "symbol": "IREN",
+    "side": "buy",
+    "qty": "27",
+    "price": "16.19",
+    "transaction_time": "2026-12-01T14:50:30.721163Z",
+    "order_id": "af66109f-7198-48fc-950d-1113b8841eae"
+  },
+  {
+    "id": "20261201153022598::1d0db3b5-c1fb-4554-bea7-6825946acd9d",
+    "symbol": "IREN",
+    "side": "sell",
+    "qty": "94",
+    "price": "16.17",
+    "transaction_time": "2026-12-01T20:30:22.598222Z",
+    "order_id": "8c4f3308-9536-43f6-bec3-4d4417c7ed70"
+  },
+  {
+    "id": "20261201153024629::5e1fdfc6-648d-4be5-b363-021de3dd9cab",
+    "symbol": "IREN",
+    "side": "sell",
+    "qty": "33",
+    "price": "16.17",
+    "transaction_time": "2026-12-01T20:30:24.629444Z",
+    "order_id": "8c4f3308-9536-43f6-bec3-4d4417c7ed70"
   }
 ]

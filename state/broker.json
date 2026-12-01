@@ -62,6 +62,42 @@
       "price": 327.07,
       "at": "2026-11-30T19:45:18.168941Z",
       "date": "2026-11-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "buy",
+      "qty": "100",
+      "price": 16.21,
+      "at": "2026-12-01T14:50:27.838485Z",
+      "date": "2026-12-01"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "buy",
+      "qty": "27",
+      "price": 16.19,
+      "at": "2026-12-01T14:50:30.721163Z",
+      "date": "2026-12-01"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "94",
+      "price": 16.17,
+      "at": "2026-12-01T20:30:22.598222Z",
+      "date": "2026-12-01"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "33",
+      "price": 16.17,
+      "at": "2026-12-01T20:30:24.629444Z",
+      "date": "2026-12-01"
     }
   ]
 }
