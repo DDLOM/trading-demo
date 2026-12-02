@@ -38,3 +38,4 @@
 {"ora_et": "2026-12-02 12:55", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 668.16 (apertura 665.58, metà range 665.31)"}
 {"ora_et": "2026-12-02 13:00", "evento": "ingresso", "ordine_id": "48afc7b7-e518-424b-afba-f418341943a9", "stato": "pending_new", "simbolo": "TSLA", "setup": "BREAKOUT", "motivo": "chiusura 424.75 sopra il massimo di giornata 424.59 dopo consolidamento", "qty": 5, "ingresso_circa": 424.75, "stop": 421.55, "target": 431.14, "perdita_max_usd": 16.0, "controvalore_usd": 2123.75, "vol_rel": 1.75, "candidati": 1}
 {"ora_et": "2026-12-02 13:05", "evento": "posizione aperta", "simbolo": "TSLA", "qty": "5", "pl_usd": 1.65, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-02 13:10", "evento": "posizione aperta", "simbolo": "TSLA", "qty": "5", "pl_usd": 3.33, "nota": "gestita da stop e target"}
