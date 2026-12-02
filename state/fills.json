@@ -97,5 +97,32 @@
     "price": "16.17",
     "transaction_time": "2026-12-01T20:30:24.629444Z",
     "order_id": "8c4f3308-9536-43f6-bec3-4d4417c7ed70"
+  },
+  {
+    "id": "20261202130022912::97753dd8-2967-4e07-a5da-4038cfdb0f1d",
+    "symbol": "TSLA",
+    "side": "buy",
+    "qty": "2",
+    "price": "424.73",
+    "transaction_time": "2026-12-02T18:00:22.91283Z",
+    "order_id": "48afc7b7-e518-424b-afba-f418341943a9"
+  },
+  {
+    "id": "20261202130023673::079b4067-517a-4aec-b454-eec4b9785c55",
+    "symbol": "TSLA",
+    "side": "buy",
+    "qty": "3",
+    "price": "424.73",
+    "transaction_time": "2026-12-02T18:00:23.673886Z",
+    "order_id": "48afc7b7-e518-424b-afba-f418341943a9"
+  },
+  {
+    "id": "20261202153020970::c2d656c1-848d-493f-bc1d-ed4dc494c571",
+    "symbol": "TSLA",
+    "side": "sell",
+    "qty": "5",
+    "price": "427.09",
+    "transaction_time": "2026-12-02T20:30:20.970697Z",
+    "order_id": "16353e01-8190-4ac9-ba38-2bedd1c105ca"
   }
 ]

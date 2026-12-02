@@ -1,37 +1,30 @@
 {
-  "data": "2026-12-01",
-  "equity_usd": 2627.86,
-  "pnl_giorno_usd": -4.54,
-  "rendimento_totale_pct": -3.67,
-  "spy_dal_inizio_pct": 1.21,
-  "n_operazioni": 2,
+  "data": "2026-12-02",
+  "equity_usd": 2639.6,
+  "pnl_giorno_usd": 11.8,
+  "rendimento_totale_pct": -3.24,
+  "spy_dal_inizio_pct": 1.17,
+  "n_operazioni": 1,
   "operazioni": [
     {
-      "simbolo": "IREN",
-      "qty": 94.0,
-      "acquisto": 16.21,
-      "vendita": 16.17,
-      "lordo_usd": -3.76
-    },
-    {
-      "simbolo": "IREN",
-      "qty": 33.0,
-      "acquisto": 16.1936,
-      "vendita": 16.17,
-      "lordo_usd": -0.78
+      "simbolo": "TSLA",
+      "qty": 5.0,
+      "acquisto": 424.73,
+      "vendita": 427.09,
+      "lordo_usd": 11.8
     }
   ],
-  "in_tasca_eur": 2357.26,
-  "guadagno_netto_eur": -142.74,
-  "rendimento_netto_pct": -5.71,
+  "in_tasca_eur": 2379.09,
+  "guadagno_netto_eur": -120.91,
+  "rendimento_netto_pct": -4.84,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -91.73
+      "eur": -81.29
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
-      "eur": -0.21
+      "eur": -0.27
     },
     {
       "voce": "Commissioni broker",
@@ -43,15 +36,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 19.39
+      "eur": 31.16
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -45.84
+      "eur": -46.06
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.85
+      "eur": -11.96
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
@@ -62,5 +55,5 @@
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": null
+  "ultimo_motivo_senza_ingresso": "nessun setup valido"
 }
