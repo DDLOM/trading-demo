@@ -25,3 +25,4 @@
 {"ora_et": "2026-12-02 11:50", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 666.21 (apertura 665.58, metà range 665.31)"}
 {"ora_et": "2026-12-02 11:55", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 666.50 (apertura 665.58, metà range 665.31)"}
 {"ora_et": "2026-12-02 12:00", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 666.00 (apertura 665.58, metà range 665.31)"}
+{"ora_et": "2026-12-02 12:05", "evento": "nessun ingresso", "motivo": "filtro mercato negativo: QQQ 665.39 (apertura 665.58, metà range 665.31)"}
