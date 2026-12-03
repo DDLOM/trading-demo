@@ -1,30 +1,44 @@
 {
-  "data": "2026-12-02",
-  "equity_usd": 2639.6,
-  "pnl_giorno_usd": 11.8,
-  "rendimento_totale_pct": -3.24,
-  "spy_dal_inizio_pct": 1.17,
-  "n_operazioni": 1,
+  "data": "2026-12-03",
+  "equity_usd": 2586.94,
+  "pnl_giorno_usd": -52.6,
+  "rendimento_totale_pct": -5.17,
+  "spy_dal_inizio_pct": 1.19,
+  "n_operazioni": 3,
   "operazioni": [
     {
-      "simbolo": "TSLA",
-      "qty": 5.0,
-      "acquisto": 424.73,
-      "vendita": 427.09,
-      "lordo_usd": 11.8
+      "simbolo": "COIN",
+      "qty": 21.0,
+      "acquisto": 99.4,
+      "vendita": 97.11,
+      "lordo_usd": -48.09
+    },
+    {
+      "simbolo": "COIN",
+      "qty": 1.0,
+      "acquisto": 99.4,
+      "vendita": 97.11,
+      "lordo_usd": -2.29
+    },
+    {
+      "simbolo": "COIN",
+      "qty": 1.0,
+      "acquisto": 99.4,
+      "vendita": 97.18,
+      "lordo_usd": -2.22
     }
   ],
-  "in_tasca_eur": 2379.09,
-  "guadagno_netto_eur": -120.91,
-  "rendimento_netto_pct": -4.84,
+  "in_tasca_eur": 2337.03,
+  "guadagno_netto_eur": -162.97,
+  "rendimento_netto_pct": -6.52,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -81.29
+      "eur": -130.09
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
-      "eur": -0.27
+      "eur": -0.36
     },
     {
       "voce": "Commissioni broker",
@@ -36,15 +50,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 31.16
+      "eur": 37.91
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -46.06
+      "eur": -46.18
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.96
+      "eur": -11.74
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
@@ -55,5 +69,5 @@
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": "nessun setup valido"
+  "ultimo_motivo_senza_ingresso": "troppo vicino alla chiusura"
 }
