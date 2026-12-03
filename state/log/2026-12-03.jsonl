@@ -10,3 +10,4 @@
 {"ora_et": "2026-12-03 10:35", "evento": "ingresso", "ordine_id": "4a0978df-d20d-4b8a-ab39-f25cac4f2915", "stato": "pending_new", "simbolo": "COIN", "setup": "BREAKOUT", "motivo": "chiusura 99.68 sopra il massimo di giornata 99.64 dopo consolidamento", "qty": 23, "ingresso_circa": 99.68, "stop": 97.21, "target": 104.63, "perdita_max_usd": 56.81, "controvalore_usd": 2292.64, "vol_rel": 1.49, "candidati": 1}
 {"ora_et": "2026-12-03 10:40", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": -11.62, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-03 10:45", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": -3.45, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-03 10:50", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": -7.82, "nota": "gestita da stop e target"}
