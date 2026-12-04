@@ -1,40 +1,18 @@
 {
-  "data": "2026-12-03",
-  "equity_usd": 2586.94,
-  "pnl_giorno_usd": -52.6,
+  "data": "2026-12-04",
+  "equity_usd": 2586.88,
+  "pnl_giorno_usd": 0.0,
   "rendimento_totale_pct": -5.17,
-  "spy_dal_inizio_pct": 1.19,
-  "n_operazioni": 3,
-  "operazioni": [
-    {
-      "simbolo": "COIN",
-      "qty": 21.0,
-      "acquisto": 99.4,
-      "vendita": 97.11,
-      "lordo_usd": -48.09
-    },
-    {
-      "simbolo": "COIN",
-      "qty": 1.0,
-      "acquisto": 99.4,
-      "vendita": 97.11,
-      "lordo_usd": -2.29
-    },
-    {
-      "simbolo": "COIN",
-      "qty": 1.0,
-      "acquisto": 99.4,
-      "vendita": 97.18,
-      "lordo_usd": -2.22
-    }
-  ],
-  "in_tasca_eur": 2337.03,
-  "guadagno_netto_eur": -162.97,
-  "rendimento_netto_pct": -6.52,
+  "spy_dal_inizio_pct": -0.3,
+  "n_operazioni": 0,
+  "operazioni": [],
+  "in_tasca_eur": 2342.66,
+  "guadagno_netto_eur": -157.34,
+  "rendimento_netto_pct": -6.29,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -130.09
+      "eur": -130.4
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
@@ -50,15 +28,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 37.91
+      "eur": 43.99
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -46.18
+      "eur": -46.29
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.74
+      "eur": -11.77
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
@@ -69,5 +47,5 @@
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": "troppo vicino alla chiusura"
+  "ultimo_motivo_senza_ingresso": "filtro mercato negativo: QQQ 657.88 (apertura 660.75, metà range 661.89)"
 }
