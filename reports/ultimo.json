@@ -1,18 +1,18 @@
 {
-  "data": "2026-12-04",
+  "data": "2026-12-07",
   "equity_usd": 2586.88,
   "pnl_giorno_usd": 0.0,
   "rendimento_totale_pct": -5.17,
-  "spy_dal_inizio_pct": -0.3,
+  "spy_dal_inizio_pct": -1.27,
   "n_operazioni": 0,
   "operazioni": [],
-  "in_tasca_eur": 2342.66,
-  "guadagno_netto_eur": -157.34,
-  "rendimento_netto_pct": -6.29,
+  "in_tasca_eur": 2328.86,
+  "guadagno_netto_eur": -171.14,
+  "rendimento_netto_pct": -6.85,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -130.4
+      "eur": -129.64
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
@@ -28,15 +28,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 43.99
+      "eur": 29.08
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -46.29
+      "eur": -46.02
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.77
+      "eur": -11.7
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
@@ -47,5 +47,5 @@
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": "filtro mercato negativo: QQQ 657.88 (apertura 660.75, metà range 661.89)"
+  "ultimo_motivo_senza_ingresso": "troppo vicino alla chiusura"
 }
