@@ -8,3 +8,4 @@
 {"ora_et": "2026-12-08 10:25", "evento": "posizione aperta", "simbolo": "NFLX", "qty": "38", "pl_usd": -19.64, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-08 10:30", "evento": "posizione aperta", "simbolo": "NFLX", "qty": "38", "pl_usd": -21.73, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-08 10:35", "evento": "posizione aperta", "simbolo": "NFLX", "qty": "38", "pl_usd": -18.12, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-08 10:40", "evento": "nessun ingresso", "motivo": "filtro mercato negativo: QQQ 646.33 (apertura 646.24, metà range 647.81)"}
