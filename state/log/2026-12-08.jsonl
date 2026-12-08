@@ -41,3 +41,4 @@
 {"ora_et": "2026-12-08 13:10", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 649.09 (apertura 646.24, metà range 647.81)"}
 {"ora_et": "2026-12-08 13:15", "evento": "ingresso", "ordine_id": "4dc8697b-d015-4263-b004-cad41a9b8551", "stato": "pending_new", "simbolo": "COIN", "setup": "BREAKOUT", "motivo": "chiusura 98.98 sopra il massimo di giornata 98.52 dopo consolidamento", "qty": 23, "ingresso_circa": 98.98, "stop": 96.93, "target": 103.08, "perdita_max_usd": 47.15, "controvalore_usd": 2276.54, "vol_rel": 3.27, "candidati": 1}
 {"ora_et": "2026-12-08 13:20", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": -4.94, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-08 13:25", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": -16.1, "nota": "gestita da stop e target"}
