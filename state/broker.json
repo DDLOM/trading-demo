@@ -161,6 +161,105 @@
       "price": 97.18,
       "at": "2026-12-03T18:15:26.176229Z",
       "date": "2026-12-03"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "buy",
+      "qty": "4",
+      "price": 60.2,
+      "at": "2026-12-08T14:50:22.570502Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "buy",
+      "qty": "28",
+      "price": 60.23,
+      "at": "2026-12-08T14:50:23.589468Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "buy",
+      "qty": "6",
+      "price": 60.23,
+      "at": "2026-12-08T14:50:24.454395Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "sell",
+      "qty": "6",
+      "price": 59.55,
+      "at": "2026-12-08T15:36:26.576548Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "sell",
+      "qty": "6",
+      "price": 59.55,
+      "at": "2026-12-08T15:36:27.482056Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "sell",
+      "qty": "23",
+      "price": 59.55,
+      "at": "2026-12-08T15:36:28.808561Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "sell",
+      "qty": "2",
+      "price": 59.53,
+      "at": "2026-12-08T15:36:29.882712Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "NFLX",
+      "side": "sell",
+      "qty": "1",
+      "price": 59.54,
+      "at": "2026-12-08T15:36:30.51554Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "buy",
+      "qty": "6",
+      "price": 99.05,
+      "at": "2026-12-08T18:15:23.298734Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "buy",
+      "qty": "17",
+      "price": 99.05,
+      "at": "2026-12-08T18:15:24.195199Z",
+      "date": "2026-12-08"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "sell",
+      "qty": "23",
+      "price": 98.99,
+      "at": "2026-12-08T20:30:23.008309Z",
+      "date": "2026-12-08"
     }
   ]
 }

@@ -67,3 +67,4 @@
 {"ora_et": "2026-12-08 15:20", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": 3.56, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-08 15:25", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": 7.47, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-08 15:30", "evento": "chiusura", "motivo": "chiusura di fine giornata", "posizioni": ["COIN"]}
+{"ora_et": "2026-12-08 16:05", "evento": "report", "equity": 2559.73, "operazioni": 6, "in_tasca_eur": 2307.87}
