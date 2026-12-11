@@ -54,3 +54,4 @@
 {"ora_et": "2026-12-11 14:15", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 642.10 (apertura 633.79, metà range 634.22)"}
 {"ora_et": "2026-12-11 14:20", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 642.05 (apertura 633.79, metà range 634.22)"}
 {"ora_et": "2026-12-11 14:25", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 640.87 (apertura 633.79, metà range 634.22)"}
+{"ora_et": "2026-12-11 14:30", "evento": "nessun ingresso", "motivo": "troppo vicino alla chiusura"}
