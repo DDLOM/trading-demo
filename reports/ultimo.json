@@ -1,22 +1,30 @@
 {
-  "data": "2026-12-11",
-  "equity_usd": 2559.62,
-  "pnl_giorno_usd": 0.0,
-  "rendimento_totale_pct": -6.17,
-  "spy_dal_inizio_pct": -3.42,
-  "n_operazioni": 0,
-  "operazioni": [],
-  "in_tasca_eur": 2313.41,
-  "guadagno_netto_eur": -186.59,
-  "rendimento_netto_pct": -7.46,
+  "data": "2026-12-14",
+  "equity_usd": 2535.33,
+  "pnl_giorno_usd": -24.29,
+  "rendimento_totale_pct": -7.06,
+  "spy_dal_inizio_pct": -4.51,
+  "n_operazioni": 1,
+  "operazioni": [
+    {
+      "simbolo": "AMZN",
+      "qty": 9.0,
+      "acquisto": 255.1689,
+      "vendita": 252.47,
+      "lordo_usd": -24.29
+    }
+  ],
+  "in_tasca_eur": 2305.08,
+  "guadagno_netto_eur": -194.92,
+  "rendimento_netto_pct": -7.8,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -155.27
+      "eur": -178.81
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
-      "eur": -0.53
+      "eur": -0.59
     },
     {
       "voce": "Commissioni broker",
@@ -28,15 +36,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 39.54
+      "eur": 55.05
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -46.21
+      "eur": -46.49
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.63
+      "eur": -11.58
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",

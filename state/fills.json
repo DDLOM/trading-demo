@@ -259,5 +259,32 @@
     "price": "98.99",
     "transaction_time": "2026-12-08T20:30:23.008309Z",
     "order_id": "e6291a47-89b0-4dcb-9362-42ad21ac3ed7"
+  },
+  {
+    "id": "20261214095025838::5c5886e5-2c76-468d-96fd-10d4b149107e",
+    "symbol": "AMZN",
+    "side": "buy",
+    "qty": "1",
+    "price": "255.16",
+    "transaction_time": "2026-12-14T14:50:25.838674Z",
+    "order_id": "ecaab322-21ed-41c4-b640-01f22638ac8c"
+  },
+  {
+    "id": "20261214095026302::6849c2de-bdc1-4ec0-b38f-188da423aa6d",
+    "symbol": "AMZN",
+    "side": "buy",
+    "qty": "8",
+    "price": "255.17",
+    "transaction_time": "2026-12-14T14:50:26.302991Z",
+    "order_id": "ecaab322-21ed-41c4-b640-01f22638ac8c"
+  },
+  {
+    "id": "20261214121623364::8c831318-36ac-4f7b-8c4c-208aff47bd63",
+    "symbol": "AMZN",
+    "side": "sell",
+    "qty": "9",
+    "price": "252.47",
+    "transaction_time": "2026-12-14T17:16:23.364686Z",
+    "order_id": "704bf45a-25d8-4792-bf1f-3ff9e52fa314"
   }
 ]
