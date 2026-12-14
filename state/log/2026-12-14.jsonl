@@ -1,1 +1,2 @@
 {"ora_et": "2026-12-14 09:50", "evento": "ingresso", "ordine_id": "ecaab322-21ed-41c4-b640-01f22638ac8c", "stato": "pending_new", "simbolo": "AMZN", "setup": "ORB", "motivo": "chiusura 255.19 sopra il massimo dei primi 15' 254.23", "qty": 9, "ingresso_circa": 255.19, "stop": 252.52, "target": 260.54, "perdita_max_usd": 24.07, "controvalore_usd": 2296.76, "vol_rel": 1.44, "candidati": 2}
+{"ora_et": "2026-12-14 09:55", "evento": "posizione aperta", "simbolo": "AMZN", "qty": "9", "pl_usd": 2.71, "nota": "gestita da stop e target"}
