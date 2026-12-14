@@ -30,3 +30,4 @@
 {"ora_et": "2026-12-14 12:15", "evento": "posizione aperta", "simbolo": "AMZN", "qty": "9", "pl_usd": -19.12, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-14 12:20", "evento": "nessun ingresso", "motivo": "filtro mercato negativo: QQQ 636.80 (apertura 641.90, metà range 645.14)"}
 {"ora_et": "2026-12-14 12:25", "evento": "nessun ingresso", "motivo": "filtro mercato negativo: QQQ 637.09 (apertura 641.90, metà range 645.14)"}
+{"ora_et": "2026-12-14 12:30", "evento": "nessun ingresso", "motivo": "filtro mercato negativo: QQQ 635.26 (apertura 641.90, metà range 645.14)"}
