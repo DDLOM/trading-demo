@@ -67,3 +67,4 @@
 {"ora_et": "2026-12-16 15:20", "evento": "posizione aperta", "simbolo": "AMD", "qty": "5", "pl_usd": 47.42, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-16 15:25", "evento": "posizione aperta", "simbolo": "AMD", "qty": "5", "pl_usd": 43.62, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-16 15:30", "evento": "chiusura", "motivo": "chiusura di fine giornata", "posizioni": ["AMD"]}
+{"ora_et": "2026-12-16 16:05", "evento": "report", "equity": 2584.86, "operazioni": 2, "in_tasca_eur": 2361.88}

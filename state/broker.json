@@ -287,6 +287,51 @@
       "price": 252.47,
       "at": "2026-12-14T17:16:23.364686Z",
       "date": "2026-12-14"
+    },
+    {
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "2",
+      "price": 447.35,
+      "at": "2026-12-16T18:40:23.188239Z",
+      "date": "2026-12-16"
+    },
+    {
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "2",
+      "price": 447.35,
+      "at": "2026-12-16T18:40:23.422005Z",
+      "date": "2026-12-16"
+    },
+    {
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "buy",
+      "qty": "1",
+      "price": 447.38,
+      "at": "2026-12-16T18:40:24.12823Z",
+      "date": "2026-12-16"
+    },
+    {
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "1",
+      "price": 457.29,
+      "at": "2026-12-16T20:30:24.704435Z",
+      "date": "2026-12-16"
+    },
+    {
+      "status": "filled",
+      "symbol": "AMD",
+      "side": "sell",
+      "qty": "4",
+      "price": 457.27,
+      "at": "2026-12-16T20:30:25.074791Z",
+      "date": "2026-12-16"
     }
   ]
 }

@@ -1,22 +1,37 @@
 {
-  "data": "2026-12-15",
-  "equity_usd": 2535.27,
-  "pnl_giorno_usd": 0.0,
-  "rendimento_totale_pct": -7.06,
-  "spy_dal_inizio_pct": -5.72,
-  "n_operazioni": 0,
-  "operazioni": [],
-  "in_tasca_eur": 2309.59,
-  "guadagno_netto_eur": -190.41,
-  "rendimento_netto_pct": -7.62,
+  "data": "2026-12-16",
+  "equity_usd": 2584.86,
+  "pnl_giorno_usd": 49.59,
+  "rendimento_totale_pct": -5.25,
+  "spy_dal_inizio_pct": -4.69,
+  "n_operazioni": 2,
+  "operazioni": [
+    {
+      "simbolo": "AMD",
+      "qty": 1.0,
+      "acquisto": 447.35,
+      "vendita": 457.29,
+      "lordo_usd": 9.94
+    },
+    {
+      "simbolo": "AMD",
+      "qty": 4.0,
+      "acquisto": 447.3575,
+      "vendita": 457.27,
+      "lordo_usd": 39.65
+    }
+  ],
+  "in_tasca_eur": 2361.88,
+  "guadagno_netto_eur": -138.12,
+  "rendimento_netto_pct": -5.52,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -179.16
+      "eur": -133.31
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
-      "eur": -0.59
+      "eur": -0.65
     },
     {
       "voce": "Commissioni broker",
@@ -28,15 +43,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 60.03
+      "eur": 66.93
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -46.59
+      "eur": -46.71
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.61
+      "eur": -11.87
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
@@ -47,5 +62,5 @@
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": "troppo vicino alla chiusura"
+  "ultimo_motivo_senza_ingresso": "filtro mercato negativo: QQQ 633.81 (apertura 635.43, metà range 634.77)"
 }
