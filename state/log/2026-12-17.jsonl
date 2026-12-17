@@ -20,3 +20,4 @@
 {"ora_et": "2026-12-17 11:25", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 661.63 (apertura 650.76, metà range 652.62)"}
 {"ora_et": "2026-12-17 11:30", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 662.20 (apertura 650.76, metà range 652.62)"}
 {"ora_et": "2026-12-17 11:35", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 662.66 (apertura 650.76, metà range 652.62)"}
+{"ora_et": "2026-12-17 11:40", "evento": "ingresso", "ordine_id": "97ee0c22-888a-4160-a265-28724f626916", "stato": "pending_new", "simbolo": "HOOD", "setup": "BREAKOUT", "motivo": "chiusura 70.69 sopra il massimo di giornata 70.66 dopo consolidamento", "qty": 32, "ingresso_circa": 70.69, "stop": 70.01, "target": 72.04, "perdita_max_usd": 21.6, "controvalore_usd": 2261.92, "vol_rel": 1.97, "candidati": 1}
