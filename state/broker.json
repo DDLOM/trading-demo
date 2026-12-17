@@ -332,6 +332,60 @@
       "price": 457.27,
       "at": "2026-12-16T20:30:25.074791Z",
       "date": "2026-12-16"
+    },
+    {
+      "status": "filled",
+      "symbol": "HOOD",
+      "side": "buy",
+      "qty": "14",
+      "price": 70.71,
+      "at": "2026-12-17T16:40:23.428277Z",
+      "date": "2026-12-17"
+    },
+    {
+      "status": "filled",
+      "symbol": "HOOD",
+      "side": "buy",
+      "qty": "4",
+      "price": 70.71,
+      "at": "2026-12-17T16:40:24.094147Z",
+      "date": "2026-12-17"
+    },
+    {
+      "status": "filled",
+      "symbol": "HOOD",
+      "side": "buy",
+      "qty": "14",
+      "price": 70.71,
+      "at": "2026-12-17T16:40:25.134383Z",
+      "date": "2026-12-17"
+    },
+    {
+      "status": "filled",
+      "symbol": "HOOD",
+      "side": "sell",
+      "qty": "28",
+      "price": 71.52,
+      "at": "2026-12-17T20:30:24.005618Z",
+      "date": "2026-12-17"
+    },
+    {
+      "status": "filled",
+      "symbol": "HOOD",
+      "side": "sell",
+      "qty": "1",
+      "price": 71.52,
+      "at": "2026-12-17T20:30:25.034622Z",
+      "date": "2026-12-17"
+    },
+    {
+      "status": "filled",
+      "symbol": "HOOD",
+      "side": "sell",
+      "qty": "3",
+      "price": 71.53,
+      "at": "2026-12-17T20:30:25.690437Z",
+      "date": "2026-12-17"
     }
   ]
 }

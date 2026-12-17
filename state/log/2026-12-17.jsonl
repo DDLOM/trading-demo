@@ -67,3 +67,4 @@
 {"ora_et": "2026-12-17 15:20", "evento": "posizione aperta", "simbolo": "HOOD", "qty": "32", "pl_usd": 21.12, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-17 15:25", "evento": "posizione aperta", "simbolo": "HOOD", "qty": "32", "pl_usd": 20.96, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-17 15:30", "evento": "chiusura", "motivo": "chiusura di fine giornata", "posizioni": ["HOOD"]}
+{"ora_et": "2026-12-17 16:05", "evento": "report", "equity": 2610.75, "operazioni": 3, "in_tasca_eur": 2384.35}

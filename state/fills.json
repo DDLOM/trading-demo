@@ -331,5 +331,59 @@
     "price": "457.27",
     "transaction_time": "2026-12-16T20:30:25.074791Z",
     "order_id": "652b6d24-8057-4126-847f-98726b32c8ae"
+  },
+  {
+    "id": "20261217114023428::eb8bf861-77c4-4bc5-af58-9539717ca20d",
+    "symbol": "HOOD",
+    "side": "buy",
+    "qty": "14",
+    "price": "70.71",
+    "transaction_time": "2026-12-17T16:40:23.428277Z",
+    "order_id": "97ee0c22-888a-4160-a265-28724f626916"
+  },
+  {
+    "id": "20261217114024094::5f8b1d72-da2a-4ca8-979f-b0f47b65c3ce",
+    "symbol": "HOOD",
+    "side": "buy",
+    "qty": "4",
+    "price": "70.71",
+    "transaction_time": "2026-12-17T16:40:24.094147Z",
+    "order_id": "97ee0c22-888a-4160-a265-28724f626916"
+  },
+  {
+    "id": "20261217114025134::cbee72b7-6657-4005-b7f8-a67ebac2c472",
+    "symbol": "HOOD",
+    "side": "buy",
+    "qty": "14",
+    "price": "70.71",
+    "transaction_time": "2026-12-17T16:40:25.134383Z",
+    "order_id": "97ee0c22-888a-4160-a265-28724f626916"
+  },
+  {
+    "id": "20261217153024005::e3ed1188-8b09-4022-acb0-90dd117eeefb",
+    "symbol": "HOOD",
+    "side": "sell",
+    "qty": "28",
+    "price": "71.52",
+    "transaction_time": "2026-12-17T20:30:24.005618Z",
+    "order_id": "f37f4645-8fba-4d81-a190-6871c489353b"
+  },
+  {
+    "id": "20261217153025034::bcc22346-7a46-4b8c-9971-16a7d43915e8",
+    "symbol": "HOOD",
+    "side": "sell",
+    "qty": "1",
+    "price": "71.52",
+    "transaction_time": "2026-12-17T20:30:25.034622Z",
+    "order_id": "f37f4645-8fba-4d81-a190-6871c489353b"
+  },
+  {
+    "id": "20261217153025690::77919417-b618-4462-ab0e-756100cfb6d5",
+    "symbol": "HOOD",
+    "side": "sell",
+    "qty": "3",
+    "price": "71.53",
+    "transaction_time": "2026-12-17T20:30:25.690437Z",
+    "order_id": "f37f4645-8fba-4d81-a190-6871c489353b"
   }
 ]
