@@ -1,1 +1,2 @@
 {"ora_et": "2026-12-18 09:50", "evento": "ingresso", "ordine_id": "6959e201-a147-400f-8e33-155cf82184b0", "stato": "pending_new", "simbolo": "TSLA", "setup": "ORB", "motivo": "chiusura 391.27 sopra il massimo dei primi 15' 387.03", "qty": 6, "ingresso_circa": 391.27, "stop": 380.91, "target": 411.99, "perdita_max_usd": 62.16, "controvalore_usd": 2347.62, "vol_rel": 1.45, "candidati": 2}
+{"ora_et": "2026-12-18 09:55", "evento": "posizione aperta", "simbolo": "TSLA", "qty": "6", "pl_usd": -13.52, "nota": "gestita da stop e target"}
