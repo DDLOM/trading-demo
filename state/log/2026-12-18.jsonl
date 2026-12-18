@@ -67,3 +67,4 @@
 {"ora_et": "2026-12-18 15:20", "evento": "posizione aperta", "simbolo": "TSLA", "qty": "6", "pl_usd": -17.18, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-18 15:25", "evento": "posizione aperta", "simbolo": "TSLA", "qty": "6", "pl_usd": -15.98, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-18 15:30", "evento": "chiusura", "motivo": "chiusura di fine giornata", "posizioni": ["TSLA"]}
+{"ora_et": "2026-12-18 16:05", "evento": "report", "equity": 2593.93, "operazioni": 3, "in_tasca_eur": 2370.25}

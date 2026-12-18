@@ -386,6 +386,51 @@
       "price": 71.53,
       "at": "2026-12-17T20:30:25.690437Z",
       "date": "2026-12-17"
+    },
+    {
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "buy",
+      "qty": "4",
+      "price": 391.68,
+      "at": "2026-12-18T14:50:23.412395Z",
+      "date": "2026-12-18"
+    },
+    {
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "buy",
+      "qty": "2",
+      "price": 391.72,
+      "at": "2026-12-18T14:50:24.712699Z",
+      "date": "2026-12-18"
+    },
+    {
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": "2",
+      "price": 388.9,
+      "at": "2026-12-18T20:30:24.980205Z",
+      "date": "2026-12-18"
+    },
+    {
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": "3",
+      "price": 388.9,
+      "at": "2026-12-18T20:30:25.822038Z",
+      "date": "2026-12-18"
+    },
+    {
+      "status": "filled",
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": "1",
+      "price": 388.9,
+      "at": "2026-12-18T20:30:27.024263Z",
+      "date": "2026-12-18"
     }
   ]
 }

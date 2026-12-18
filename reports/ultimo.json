@@ -1,44 +1,44 @@
 {
-  "data": "2026-12-17",
-  "equity_usd": 2610.75,
-  "pnl_giorno_usd": 25.95,
-  "rendimento_totale_pct": -4.3,
-  "spy_dal_inizio_pct": -1.54,
+  "data": "2026-12-18",
+  "equity_usd": 2593.93,
+  "pnl_giorno_usd": -16.76,
+  "rendimento_totale_pct": -4.91,
+  "spy_dal_inizio_pct": -0.41,
   "n_operazioni": 3,
   "operazioni": [
     {
-      "simbolo": "HOOD",
-      "qty": 28.0,
-      "acquisto": 70.71,
-      "vendita": 71.52,
-      "lordo_usd": 22.68
+      "simbolo": "TSLA",
+      "qty": 2.0,
+      "acquisto": 391.68,
+      "vendita": 388.9,
+      "lordo_usd": -5.56
     },
     {
-      "simbolo": "HOOD",
-      "qty": 1.0,
-      "acquisto": 70.71,
-      "vendita": 71.52,
-      "lordo_usd": 0.81
-    },
-    {
-      "simbolo": "HOOD",
+      "simbolo": "TSLA",
       "qty": 3.0,
-      "acquisto": 70.71,
-      "vendita": 71.53,
-      "lordo_usd": 2.46
+      "acquisto": 391.6933,
+      "vendita": 388.9,
+      "lordo_usd": -8.38
+    },
+    {
+      "simbolo": "TSLA",
+      "qty": 1.0,
+      "acquisto": 391.72,
+      "vendita": 388.9,
+      "lordo_usd": -2.82
     }
   ],
-  "in_tasca_eur": 2384.35,
-  "guadagno_netto_eur": -115.65,
-  "rendimento_netto_pct": -4.63,
+  "in_tasca_eur": 2370.25,
+  "guadagno_netto_eur": -129.75,
+  "rendimento_netto_pct": -5.19,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -109.0
+      "eur": -124.73
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
-      "eur": -0.75
+      "eur": -0.83
     },
     {
       "voce": "Commissioni broker",
@@ -50,15 +50,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 65.26
+      "eur": 66.93
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -46.68
+      "eur": -46.71
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.98
+      "eur": -11.91
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
@@ -69,5 +69,5 @@
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": "nessun setup valido"
+  "ultimo_motivo_senza_ingresso": null
 }
