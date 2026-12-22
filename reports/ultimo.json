@@ -1,18 +1,18 @@
 {
-  "data": "2026-12-21",
+  "data": "2026-12-22",
   "equity_usd": 2593.87,
   "pnl_giorno_usd": 0.0,
   "rendimento_totale_pct": -4.92,
-  "spy_dal_inizio_pct": 0.17,
+  "spy_dal_inizio_pct": -0.23,
   "n_operazioni": 0,
   "operazioni": [],
-  "in_tasca_eur": 2369.58,
-  "guadagno_netto_eur": -130.42,
-  "rendimento_netto_pct": -5.22,
+  "in_tasca_eur": 2373.35,
+  "guadagno_netto_eur": -126.65,
+  "rendimento_netto_pct": -5.07,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -124.69
+      "eur": -124.89
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
@@ -28,15 +28,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 66.21
+      "eur": 70.27
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -46.7
+      "eur": -46.77
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.91
+      "eur": -11.93
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
