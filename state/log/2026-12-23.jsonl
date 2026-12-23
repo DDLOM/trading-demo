@@ -49,3 +49,4 @@
 {"ora_et": "2026-12-23 13:50", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 674.93 (apertura 668.21, metà range 669.66)"}
 {"ora_et": "2026-12-23 13:55", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 674.72 (apertura 668.21, metà range 669.66)"}
 {"ora_et": "2026-12-23 14:00", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 674.88 (apertura 668.21, metà range 669.66)"}
+{"ora_et": "2026-12-23 14:05", "evento": "ingresso", "ordine_id": "1678a7c7-4b57-47f2-b711-c60d3919df64", "stato": "pending_new", "simbolo": "COIN", "setup": "BREAKOUT", "motivo": "chiusura 98.05 sopra il massimo di giornata 98.04 dopo consolidamento", "qty": 23, "ingresso_circa": 98.05, "stop": 97.39, "target": 99.36, "perdita_max_usd": 15.07, "controvalore_usd": 2255.03, "vol_rel": 3.62, "candidati": 2}
