@@ -4,3 +4,4 @@
 {"ora_et": "2026-12-23 10:05", "evento": "posizione aperta", "simbolo": "IREN", "qty": "188", "pl_usd": -4.7, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-23 10:10", "evento": "posizione aperta", "simbolo": "IREN", "qty": "188", "pl_usd": -13.14, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-23 10:15", "evento": "posizione aperta", "simbolo": "IREN", "qty": "188", "pl_usd": -25.06, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-23 10:20", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 669.99 (apertura 668.21, metà range 669.66)"}
