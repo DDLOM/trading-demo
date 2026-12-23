@@ -431,6 +431,132 @@
       "price": 388.9,
       "at": "2026-12-18T20:30:27.024263Z",
       "date": "2026-12-18"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "buy",
+      "qty": "188",
+      "price": 12.3,
+      "at": "2026-12-23T14:50:22.766219Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "73",
+      "price": 12.05,
+      "at": "2026-12-23T15:19:11.910832Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "2",
+      "price": 12.05,
+      "at": "2026-12-23T15:19:12.948847Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "51",
+      "price": 12.05,
+      "at": "2026-12-23T15:19:13.318405Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "47",
+      "price": 12.05,
+      "at": "2026-12-23T15:19:14.47367Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "5",
+      "price": 12.05,
+      "at": "2026-12-23T15:19:15.054638Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "IREN",
+      "side": "sell",
+      "qty": "10",
+      "price": 12.05,
+      "at": "2026-12-23T15:19:15.796832Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "buy",
+      "qty": "17",
+      "price": 98.01,
+      "at": "2026-12-23T19:05:21.750555Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "buy",
+      "qty": "3",
+      "price": 98.01,
+      "at": "2026-12-23T19:05:22.260744Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "buy",
+      "qty": "3",
+      "price": 98.01,
+      "at": "2026-12-23T19:05:22.988505Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "sell",
+      "qty": "10",
+      "price": 98.0,
+      "at": "2026-12-23T20:30:25.478474Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "sell",
+      "qty": "10",
+      "price": 98.01,
+      "at": "2026-12-23T20:30:26.280386Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "sell",
+      "qty": "2",
+      "price": 98.01,
+      "at": "2026-12-23T20:30:27.093234Z",
+      "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "COIN",
+      "side": "sell",
+      "qty": "1",
+      "price": 98.02,
+      "at": "2026-12-23T20:30:27.798749Z",
+      "date": "2026-12-23"
     }
   ]
 }
