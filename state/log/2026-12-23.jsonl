@@ -1,2 +1,3 @@
 {"ora_et": "2026-12-23 09:50", "evento": "ingresso", "ordine_id": "1ac78a29-678e-4752-8c78-b060f9093ebe", "stato": "pending_new", "simbolo": "IREN", "setup": "ORB", "motivo": "chiusura 12.36 sopra il massimo dei primi 15' 12.27", "qty": 188, "ingresso_circa": 12.36, "stop": 12.05, "target": 12.96, "perdita_max_usd": 58.28, "controvalore_usd": 2323.68, "vol_rel": 2.14, "candidati": 2}
 {"ora_et": "2026-12-23 09:55", "evento": "posizione aperta", "simbolo": "IREN", "qty": "188", "pl_usd": -4.7, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-23 10:00", "evento": "posizione aperta", "simbolo": "IREN", "qty": "188", "pl_usd": -7.5, "nota": "gestita da stop e target"}
