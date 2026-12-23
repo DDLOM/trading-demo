@@ -57,3 +57,4 @@
 {"ora_et": "2026-12-23 14:30", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": 0.92, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-23 14:35", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": 2.3, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-23 14:40", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": 2.99, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-23 14:45", "evento": "posizione aperta", "simbolo": "COIN", "qty": "23", "pl_usd": -2.99, "nota": "gestita da stop e target"}
