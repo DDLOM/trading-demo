@@ -557,6 +557,42 @@
       "price": 98.02,
       "at": "2026-12-23T20:30:27.798749Z",
       "date": "2026-12-23"
+    },
+    {
+      "status": "filled",
+      "symbol": "SMCI",
+      "side": "buy",
+      "qty": "81",
+      "price": 27.93,
+      "at": "2026-12-24T14:50:25.467104Z",
+      "date": "2026-12-24"
+    },
+    {
+      "status": "filled",
+      "symbol": "SMCI",
+      "side": "sell",
+      "qty": "31",
+      "price": 27.83,
+      "at": "2026-12-24T17:30:24.527344Z",
+      "date": "2026-12-24"
+    },
+    {
+      "status": "filled",
+      "symbol": "SMCI",
+      "side": "sell",
+      "qty": "36",
+      "price": 27.83,
+      "at": "2026-12-24T17:30:25.593155Z",
+      "date": "2026-12-24"
+    },
+    {
+      "status": "filled",
+      "symbol": "SMCI",
+      "side": "sell",
+      "qty": "14",
+      "price": 27.82,
+      "at": "2026-12-24T17:30:26.852195Z",
+      "date": "2026-12-24"
     }
   ]
 }

@@ -31,3 +31,4 @@
 {"ora_et": "2026-12-24 12:20", "evento": "posizione aperta", "simbolo": "SMCI", "qty": "81", "pl_usd": -2.43, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-24 12:25", "evento": "posizione aperta", "simbolo": "SMCI", "qty": "81", "pl_usd": -8.51, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-24 12:30", "evento": "chiusura", "motivo": "chiusura di fine giornata", "posizioni": ["SMCI"]}
+{"ora_et": "2026-12-24 13:05", "evento": "report", "equity": 2538.43, "operazioni": 3, "in_tasca_eur": 2324.11}

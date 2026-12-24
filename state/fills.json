@@ -556,5 +556,41 @@
     "price": "98.02",
     "transaction_time": "2026-12-23T20:30:27.798749Z",
     "order_id": "45448f1a-640a-4efc-b2fe-f67c312776a2"
+  },
+  {
+    "id": "20261224095025467::780b655b-ed2f-46be-b664-dadab130949d",
+    "symbol": "SMCI",
+    "side": "buy",
+    "qty": "81",
+    "price": "27.93",
+    "transaction_time": "2026-12-24T14:50:25.467104Z",
+    "order_id": "7c6f2d1d-4326-4a2e-8917-838a7aa5da45"
+  },
+  {
+    "id": "20261224123024527::10de77a4-08d2-4ee4-b95b-fc40aec33f71",
+    "symbol": "SMCI",
+    "side": "sell",
+    "qty": "31",
+    "price": "27.83",
+    "transaction_time": "2026-12-24T17:30:24.527344Z",
+    "order_id": "aef1c9a7-8c1f-4c66-afce-7fb726707f46"
+  },
+  {
+    "id": "20261224123025593::ccf792a5-8cf2-4602-b4c2-f8033c89576a",
+    "symbol": "SMCI",
+    "side": "sell",
+    "qty": "36",
+    "price": "27.83",
+    "transaction_time": "2026-12-24T17:30:25.593155Z",
+    "order_id": "aef1c9a7-8c1f-4c66-afce-7fb726707f46"
+  },
+  {
+    "id": "20261224123026852::820cb8f4-54dc-45ea-bd4e-32954ce06870",
+    "symbol": "SMCI",
+    "side": "sell",
+    "qty": "14",
+    "price": "27.82",
+    "transaction_time": "2026-12-24T17:30:26.852195Z",
+    "order_id": "aef1c9a7-8c1f-4c66-afce-7fb726707f46"
   }
 ]

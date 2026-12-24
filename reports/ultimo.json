@@ -1,93 +1,44 @@
 {
-  "data": "2026-12-23",
-  "equity_usd": 2546.78,
-  "pnl_giorno_usd": -47.09,
-  "rendimento_totale_pct": -6.64,
-  "spy_dal_inizio_pct": 0.57,
-  "n_operazioni": 10,
+  "data": "2026-12-24",
+  "equity_usd": 2538.43,
+  "pnl_giorno_usd": -8.24,
+  "rendimento_totale_pct": -6.95,
+  "spy_dal_inizio_pct": 1.34,
+  "n_operazioni": 3,
   "operazioni": [
     {
-      "simbolo": "IREN",
-      "qty": 73.0,
-      "acquisto": 12.3,
-      "vendita": 12.05,
-      "lordo_usd": -18.25
+      "simbolo": "SMCI",
+      "qty": 31.0,
+      "acquisto": 27.93,
+      "vendita": 27.83,
+      "lordo_usd": -3.1
     },
     {
-      "simbolo": "IREN",
-      "qty": 2.0,
-      "acquisto": 12.3,
-      "vendita": 12.05,
-      "lordo_usd": -0.5
+      "simbolo": "SMCI",
+      "qty": 36.0,
+      "acquisto": 27.93,
+      "vendita": 27.83,
+      "lordo_usd": -3.6
     },
     {
-      "simbolo": "IREN",
-      "qty": 51.0,
-      "acquisto": 12.3,
-      "vendita": 12.05,
-      "lordo_usd": -12.75
-    },
-    {
-      "simbolo": "IREN",
-      "qty": 47.0,
-      "acquisto": 12.3,
-      "vendita": 12.05,
-      "lordo_usd": -11.75
-    },
-    {
-      "simbolo": "IREN",
-      "qty": 5.0,
-      "acquisto": 12.3,
-      "vendita": 12.05,
-      "lordo_usd": -1.25
-    },
-    {
-      "simbolo": "IREN",
-      "qty": 10.0,
-      "acquisto": 12.3,
-      "vendita": 12.05,
-      "lordo_usd": -2.5
-    },
-    {
-      "simbolo": "COIN",
-      "qty": 10.0,
-      "acquisto": 98.01,
-      "vendita": 98.0,
-      "lordo_usd": -0.1
-    },
-    {
-      "simbolo": "COIN",
-      "qty": 10.0,
-      "acquisto": 98.01,
-      "vendita": 98.01,
-      "lordo_usd": -0.0
-    },
-    {
-      "simbolo": "COIN",
-      "qty": 2.0,
-      "acquisto": 98.01,
-      "vendita": 98.01,
-      "lordo_usd": 0.0
-    },
-    {
-      "simbolo": "COIN",
-      "qty": 1.0,
-      "acquisto": 98.01,
-      "vendita": 98.02,
-      "lordo_usd": 0.01
+      "simbolo": "SMCI",
+      "qty": 14.0,
+      "acquisto": 27.93,
+      "vendita": 27.82,
+      "lordo_usd": -1.54
     }
   ],
-  "in_tasca_eur": 2331.88,
-  "guadagno_netto_eur": -168.12,
-  "rendimento_netto_pct": -6.72,
+  "in_tasca_eur": 2324.11,
+  "guadagno_netto_eur": -175.89,
+  "rendimento_netto_pct": -7.04,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -169.13
+      "eur": -176.85
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
-      "eur": -1.1
+      "eur": -1.18
     },
     {
       "voce": "Commissioni broker",
@@ -107,7 +58,7 @@
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.72
+      "eur": -11.68
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
@@ -118,5 +69,5 @@
       "eur": -0.0
     }
   ],
-  "ultimo_motivo_senza_ingresso": "nessun setup valido"
+  "ultimo_motivo_senza_ingresso": null
 }
