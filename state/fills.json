@@ -592,5 +592,50 @@
     "price": "27.82",
     "transaction_time": "2026-12-24T17:30:26.852195Z",
     "order_id": "aef1c9a7-8c1f-4c66-afce-7fb726707f46"
+  },
+  {
+    "id": "20261228101523925::2177d793-7d8e-4a39-bbfa-1677a84ba2b1",
+    "symbol": "AMD",
+    "side": "buy",
+    "qty": "4",
+    "price": "475.64",
+    "transaction_time": "2026-12-28T15:15:23.925854Z",
+    "order_id": "a8e4d6b4-be17-4cd3-ace5-6f2ce82de6c3"
+  },
+  {
+    "id": "20261228104059193::612b1bec-b519-4024-b0f5-437181c5fad5",
+    "symbol": "AMD",
+    "side": "sell",
+    "qty": "3",
+    "price": "471.51",
+    "transaction_time": "2026-12-28T15:40:59.193361Z",
+    "order_id": "2d9e4060-e2ae-48c9-b44b-d3254784e13b"
+  },
+  {
+    "id": "20261228104100423::21e91034-9262-405c-94a3-b754ea071297",
+    "symbol": "AMD",
+    "side": "sell",
+    "qty": "1",
+    "price": "471.27",
+    "transaction_time": "2026-12-28T15:41:00.423372Z",
+    "order_id": "2d9e4060-e2ae-48c9-b44b-d3254784e13b"
+  },
+  {
+    "id": "20261228141523727::59b8ff92-b095-49a2-a70c-a87ef2710477",
+    "symbol": "AMD",
+    "side": "buy",
+    "qty": "4",
+    "price": "476.12",
+    "transaction_time": "2026-12-28T19:15:23.727368Z",
+    "order_id": "187c26fb-394d-4074-b8d9-a843366099e6"
+  },
+  {
+    "id": "20261228153026902::49d98873-4ebc-41d4-b0ad-7927f101776f",
+    "symbol": "AMD",
+    "side": "sell",
+    "qty": "4",
+    "price": "479.68",
+    "transaction_time": "2026-12-28T20:30:26.90276Z",
+    "order_id": "1d413e7b-ba00-4b82-82f0-5a72d9d075b2"
   }
 ]
