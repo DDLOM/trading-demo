@@ -9,3 +9,4 @@
 {"ora_et": "2026-12-28 10:30", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": -4.36, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-28 10:35", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": -8.32, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-28 10:40", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": -15.8, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-28 10:45", "evento": "nessun ingresso", "motivo": "filtro mercato negativo: QQQ 674.62 (apertura 676.04, metà range 674.15)"}
