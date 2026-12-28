@@ -66,3 +66,4 @@
 {"ora_et": "2026-12-28 15:15", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": 14.12, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-28 15:20", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": 12.44, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-28 15:25", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": 17.84, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-28 15:30", "evento": "chiusura", "motivo": "chiusura di fine giornata", "posizioni": ["AMD"]}
