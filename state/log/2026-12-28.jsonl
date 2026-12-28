@@ -53,3 +53,4 @@
 {"ora_et": "2026-12-28 14:10", "evento": "nessun ingresso", "motivo": "nessun setup valido", "filtro": "QQQ 676.87 (apertura 676.04, metà range 674.15)"}
 {"ora_et": "2026-12-28 14:15", "evento": "ingresso", "ordine_id": "187c26fb-394d-4074-b8d9-a843366099e6", "stato": "pending_new", "simbolo": "AMD", "setup": "BREAKOUT", "motivo": "chiusura 476.16 sopra il massimo di giornata 475.84 dopo consolidamento", "qty": 4, "ingresso_circa": 476.16, "stop": 473.44, "target": 481.6, "perdita_max_usd": 10.88, "controvalore_usd": 1904.64, "vol_rel": 1.36, "candidati": 1}
 {"ora_et": "2026-12-28 14:20", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": 4.68, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-28 14:25", "evento": "posizione aperta", "simbolo": "AMD", "qty": "4", "pl_usd": 7.12, "nota": "gestita da stop e target"}
