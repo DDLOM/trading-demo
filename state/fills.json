@@ -637,5 +637,59 @@
     "price": "479.68",
     "transaction_time": "2026-12-28T20:30:26.90276Z",
     "order_id": "1d413e7b-ba00-4b82-82f0-5a72d9d075b2"
+  },
+  {
+    "id": "20261230095022946::d88931e7-2065-4e80-8deb-87fb0d7c61d9",
+    "symbol": "PLTR",
+    "side": "buy",
+    "qty": "1",
+    "price": "215.1",
+    "transaction_time": "2026-12-30T14:50:22.946156Z",
+    "order_id": "6fc46aba-8f5b-4de3-98fb-dbcb500bddbb"
+  },
+  {
+    "id": "20261230095023567::ac23ff2f-1a76-4b2f-9ef1-60213616719e",
+    "symbol": "PLTR",
+    "side": "buy",
+    "qty": "5",
+    "price": "215.11",
+    "transaction_time": "2026-12-30T14:50:23.567172Z",
+    "order_id": "6fc46aba-8f5b-4de3-98fb-dbcb500bddbb"
+  },
+  {
+    "id": "20261230095024424::d9238aac-8e5b-4a76-857c-238d3c973665",
+    "symbol": "PLTR",
+    "side": "buy",
+    "qty": "4",
+    "price": "215.1",
+    "transaction_time": "2026-12-30T14:50:24.424056Z",
+    "order_id": "6fc46aba-8f5b-4de3-98fb-dbcb500bddbb"
+  },
+  {
+    "id": "20261230114048512::8234365e-029b-48aa-a427-1fb19661235e",
+    "symbol": "PLTR",
+    "side": "sell",
+    "qty": "7",
+    "price": "211.88",
+    "transaction_time": "2026-12-30T16:40:48.512104Z",
+    "order_id": "5db516e7-4b23-4872-9b54-922ccc6b5954"
+  },
+  {
+    "id": "20261230114049726::e9392336-fdfb-4dbf-892b-ee0d06e6eda1",
+    "symbol": "PLTR",
+    "side": "sell",
+    "qty": "1",
+    "price": "211.88",
+    "transaction_time": "2026-12-30T16:40:49.726162Z",
+    "order_id": "5db516e7-4b23-4872-9b54-922ccc6b5954"
+  },
+  {
+    "id": "20261230114050303::e95fccb5-cbf0-4edd-ab67-fd862a73432d",
+    "symbol": "PLTR",
+    "side": "sell",
+    "qty": "2",
+    "price": "211.88",
+    "transaction_time": "2026-12-30T16:40:50.303188Z",
+    "order_id": "5db516e7-4b23-4872-9b54-922ccc6b5954"
   }
 ]

@@ -638,6 +638,60 @@
       "price": 479.68,
       "at": "2026-12-28T20:30:26.90276Z",
       "date": "2026-12-28"
+    },
+    {
+      "status": "filled",
+      "symbol": "PLTR",
+      "side": "buy",
+      "qty": "1",
+      "price": 215.1,
+      "at": "2026-12-30T14:50:22.946156Z",
+      "date": "2026-12-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "PLTR",
+      "side": "buy",
+      "qty": "5",
+      "price": 215.11,
+      "at": "2026-12-30T14:50:23.567172Z",
+      "date": "2026-12-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "PLTR",
+      "side": "buy",
+      "qty": "4",
+      "price": 215.1,
+      "at": "2026-12-30T14:50:24.424056Z",
+      "date": "2026-12-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "PLTR",
+      "side": "sell",
+      "qty": "7",
+      "price": 211.88,
+      "at": "2026-12-30T16:40:48.512104Z",
+      "date": "2026-12-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "PLTR",
+      "side": "sell",
+      "qty": "1",
+      "price": 211.88,
+      "at": "2026-12-30T16:40:49.726162Z",
+      "date": "2026-12-30"
+    },
+    {
+      "status": "filled",
+      "symbol": "PLTR",
+      "side": "sell",
+      "qty": "2",
+      "price": 211.88,
+      "at": "2026-12-30T16:40:50.303188Z",
+      "date": "2026-12-30"
     }
   ]
 }
