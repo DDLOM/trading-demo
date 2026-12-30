@@ -21,3 +21,4 @@
 {"ora_et": "2026-12-30 11:30", "evento": "posizione aperta", "simbolo": "PLTR", "qty": "10", "pl_usd": -25.4, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-30 11:35", "evento": "posizione aperta", "simbolo": "PLTR", "qty": "10", "pl_usd": -25.8, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-30 11:40", "evento": "posizione aperta", "simbolo": "PLTR", "qty": "10", "pl_usd": -30.45, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-30 11:45", "evento": "nessun ingresso", "motivo": "filtro mercato negativo: QQQ 671.22 (apertura 676.36, metà range 676.19)"}
