@@ -1,3 +1,4 @@
 {"ora_et": "2026-12-30 09:50", "evento": "ingresso", "ordine_id": "6fc46aba-8f5b-4de3-98fb-dbcb500bddbb", "stato": "pending_new", "simbolo": "PLTR", "setup": "ORB", "motivo": "chiusura 214.76 sopra il massimo dei primi 15' 214.04", "qty": 10, "ingresso_circa": 214.76, "stop": 211.89, "target": 220.49, "perdita_max_usd": 28.7, "controvalore_usd": 2147.6, "vol_rel": 2.61, "candidati": 1}
 {"ora_et": "2026-12-30 09:55", "evento": "posizione aperta", "simbolo": "PLTR", "qty": "10", "pl_usd": -4.04, "nota": "gestita da stop e target"}
 {"ora_et": "2026-12-30 10:00", "evento": "posizione aperta", "simbolo": "PLTR", "qty": "10", "pl_usd": -1.85, "nota": "gestita da stop e target"}
+{"ora_et": "2026-12-30 10:05", "evento": "posizione aperta", "simbolo": "PLTR", "qty": "10", "pl_usd": -13.65, "nota": "gestita da stop e target"}
