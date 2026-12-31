@@ -1,40 +1,18 @@
 {
-  "data": "2026-12-30",
-  "equity_usd": 2503.51,
-  "pnl_giorno_usd": -32.25,
+  "data": "2026-12-31",
+  "equity_usd": 2503.45,
+  "pnl_giorno_usd": 0.0,
   "rendimento_totale_pct": -8.23,
-  "spy_dal_inizio_pct": -0.1,
-  "n_operazioni": 3,
-  "operazioni": [
-    {
-      "simbolo": "PLTR",
-      "qty": 7.0,
-      "acquisto": 215.1071,
-      "vendita": 211.88,
-      "lordo_usd": -22.59
-    },
-    {
-      "simbolo": "PLTR",
-      "qty": 1.0,
-      "acquisto": 215.1,
-      "vendita": 211.88,
-      "lordo_usd": -3.22
-    },
-    {
-      "simbolo": "PLTR",
-      "qty": 2.0,
-      "acquisto": 215.1,
-      "vendita": 211.88,
-      "lordo_usd": -6.44
-    }
-  ],
-  "in_tasca_eur": 2309.04,
-  "guadagno_netto_eur": -190.96,
-  "rendimento_netto_pct": -7.64,
+  "spy_dal_inizio_pct": -0.99,
+  "n_operazioni": 0,
+  "operazioni": [],
+  "in_tasca_eur": 2311.66,
+  "guadagno_netto_eur": -188.34,
+  "rendimento_netto_pct": -7.53,
   "voci_eur": [
     {
       "voce": "Guadagno lordo dei trade",
-      "eur": -211.01
+      "eur": -211.25
     },
     {
       "voce": "Fee USA sulle vendite (SEC + FINRA)",
@@ -50,15 +28,15 @@
     },
     {
       "voce": "Effetto cambio sul capitale",
-      "eur": 92.72
+      "eur": 95.65
     },
     {
       "voce": "Bonifico di prelievo",
-      "eur": -47.18
+      "eur": -47.24
     },
     {
       "voce": "Cambio in uscita (USD -> EUR)",
-      "eur": -11.6
+      "eur": -11.62
     },
     {
       "voce": "Imposta 26% sulle plusvalenze",
